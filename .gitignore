@@ -1,4 +1,6 @@
 .env
+.env.*
+!.env.example
 submissions.json
 .submissions.json.tmp
 submissions.txt
@@ -7,3 +9,6 @@ submissions.txt.tmp
 .venv/
 __pycache__/
 *.py[cod]
+node_modules/
+dist/
+.vercel/
